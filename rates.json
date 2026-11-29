@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-11-29T08:48:14+00:00",
-  "updated_fa": "12:18",
+  "updated_iso": "2026-11-29T08:54:08+00:00",
+  "updated_fa": "12:24",
   "updated_date": "1405-09-08",
   "currency": "toman",
   "source": "navasan.tech",
@@ -10,72 +10,72 @@
       "title": "یورو",
       "emoji": "🇪🇺",
       "group": "currency",
-      "value": 331250,
-      "change": 3610
+      "value": 331580,
+      "change": 3940
     },
     {
       "id": "usd",
       "title": "دلار آمریکا",
       "emoji": "🇺🇸",
       "group": "currency",
-      "value": 302500,
-      "change": 3300
+      "value": 302800,
+      "change": 3600
     },
     {
       "id": "sekkeh",
       "title": "سکه امامی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 271000000,
-      "change": 3000000
+      "value": 272500000,
+      "change": 4500000
     },
     {
       "id": "bahar",
       "title": "سکه بهار آزادی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 260000000,
-      "change": 0
+      "value": 262000000,
+      "change": 2000000
     },
     {
       "id": "nim",
       "title": "نیم‌سکه",
       "emoji": "🪙",
       "group": "gold",
-      "value": 143000000,
-      "change": 0
+      "value": 144000000,
+      "change": 1000000
     },
     {
       "id": "rob",
       "title": "ربع‌سکه",
       "emoji": "🪙",
       "group": "gold",
-      "value": 77500000,
-      "change": 1000000
+      "value": 78000000,
+      "change": 1500000
     },
     {
       "id": "gerami",
       "title": "سکه گرمی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 38000000,
-      "change": 0
+      "value": 39000000,
+      "change": 1000000
     },
     {
       "id": "18ayar",
       "title": "طلای ۱۸ عیار (گرم)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 26478600,
-      "change": -57710
+      "value": 26524770,
+      "change": -11540
     },
     {
       "id": "abshodeh",
       "title": "مثقال طلا (آبشده)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 114700000,
-      "change": -250000
+      "value": 114900000,
+      "change": -50000
     }
   ]
 }
