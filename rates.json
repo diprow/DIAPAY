@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-03T16:30:24+00:00",
-  "updated_fa": "20:00",
+  "updated_iso": "2026-12-03T16:36:10+00:00",
+  "updated_fa": "20:06",
   "updated_date": "1405-09-12",
   "currency": "toman",
   "source": "navasan.tech",
@@ -18,8 +18,8 @@
       "title": "دلار آمریکا",
       "emoji": "🇺🇸",
       "group": "currency",
-      "value": 302000,
-      "change": 3000
+      "value": 302500,
+      "change": 3500
     },
     {
       "id": "sekkeh",
