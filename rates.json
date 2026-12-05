@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-05T15:06:10+00:00",
-  "updated_fa": "18:36",
+  "updated_iso": "2026-12-05T15:12:10+00:00",
+  "updated_fa": "18:42",
   "updated_date": "1405-09-14",
   "currency": "toman",
   "source": "navasan.tech",
@@ -10,16 +10,16 @@
       "title": "یورو",
       "emoji": "🇪🇺",
       "group": "currency",
-      "value": 321510,
-      "change": -3010
+      "value": 321180,
+      "change": -3340
     },
     {
       "id": "usd",
       "title": "دلار آمریکا",
       "emoji": "🇺🇸",
       "group": "currency",
-      "value": 296800,
-      "change": -2700
+      "value": 296500,
+      "change": -3000
     },
     {
       "id": "sekkeh",
@@ -66,16 +66,16 @@
       "title": "طلای ۱۸ عیار (گرم)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 26199270,
-      "change": -36940
+      "value": 26143870,
+      "change": -92340
     },
     {
       "id": "abshodeh",
       "title": "مثقال طلا (آبشده)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 113490000,
-      "change": -160000
+      "value": 113250000,
+      "change": -400000
     }
   ]
 }
