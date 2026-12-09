@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-09T10:48:10+00:00",
-  "updated_fa": "14:18",
+  "updated_iso": "2026-12-09T10:54:09+00:00",
+  "updated_fa": "14:24",
   "updated_date": "1405-09-18",
   "currency": "toman",
   "source": "navasan.tech",
@@ -26,8 +26,8 @@
       "title": "سکه امامی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 264000000,
-      "change": 1500000
+      "value": 263500000,
+      "change": 1000000
     },
     {
       "id": "bahar",
