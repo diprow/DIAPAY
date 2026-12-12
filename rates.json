@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-12T18:54:09+00:00",
-  "updated_fa": "22:24",
+  "updated_iso": "2026-12-12T21:59:08+00:00",
+  "updated_fa": "01:29",
   "updated_date": "1405-09-21",
   "currency": "toman",
   "source": "navasan.tech",
@@ -11,7 +11,7 @@
       "emoji": "🇪🇺",
       "group": "currency",
       "value": 313470,
-      "change": -410
+      "change": 0
     },
     {
       "id": "usd",
@@ -19,7 +19,7 @@
       "emoji": "🇺🇸",
       "group": "currency",
       "value": 290600,
-      "change": -400
+      "change": 0
     },
     {
       "id": "sekkeh",
@@ -27,7 +27,7 @@
       "emoji": "🪙",
       "group": "gold",
       "value": 257000000,
-      "change": -5000000
+      "change": 0
     },
     {
       "id": "bahar",
@@ -35,7 +35,7 @@
       "emoji": "🪙",
       "group": "gold",
       "value": 252000000,
-      "change": -6000000
+      "change": 0
     },
     {
       "id": "nim",
@@ -43,7 +43,7 @@
       "emoji": "🪙",
       "group": "gold",
       "value": 136000000,
-      "change": -2000000
+      "change": 0
     },
     {
       "id": "rob",
@@ -51,7 +51,7 @@
       "emoji": "🪙",
       "group": "gold",
       "value": 74000000,
-      "change": -1000000
+      "change": 0
     },
     {
       "id": "gerami",
@@ -67,7 +67,7 @@
       "emoji": "🥇",
       "group": "gold",
       "value": 25659080,
-      "change": -143130
+      "change": 0
     },
     {
       "id": "abshodeh",
@@ -75,7 +75,7 @@
       "emoji": "🥇",
       "group": "gold",
       "value": 111150000,
-      "change": -620000
+      "change": 0
     }
   ]
 }
