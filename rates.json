@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-13T15:48:11+00:00",
-  "updated_fa": "19:18",
+  "updated_iso": "2026-12-13T15:54:17+00:00",
+  "updated_fa": "19:24",
   "updated_date": "1405-09-22",
   "currency": "toman",
   "source": "navasan.tech",
@@ -66,16 +66,16 @@
       "title": "طلای ۱۸ عیار (گرم)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 25612910,
-      "change": -46170
+      "value": 25626760,
+      "change": -32320
     },
     {
       "id": "abshodeh",
       "title": "مثقال طلا (آبشده)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 110950000,
-      "change": -200000
+      "value": 111010000,
+      "change": -140000
     }
   ]
 }
