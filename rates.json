@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-15T08:30:10+00:00",
-  "updated_fa": "12:00",
+  "updated_iso": "2026-12-15T08:36:18+00:00",
+  "updated_fa": "12:06",
   "updated_date": "1405-09-23",
   "currency": "toman",
   "source": "navasan.tech",
@@ -18,24 +18,24 @@
       "title": "دلار آمریکا",
       "emoji": "🇺🇸",
       "group": "currency",
-      "value": 288800,
-      "change": 3000
+      "value": 288500,
+      "change": 2700
     },
     {
       "id": "sekkeh",
       "title": "سکه امامی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 249500000,
-      "change": -1500000
+      "value": 251000000,
+      "change": 0
     },
     {
       "id": "bahar",
       "title": "سکه بهار آزادی",
       "emoji": "🪙",
       "group": "gold",
-      "value": 242000000,
-      "change": -3000000
+      "value": 243000000,
+      "change": -2000000
     },
     {
       "id": "nim",
@@ -50,8 +50,8 @@
       "title": "ربع‌سکه",
       "emoji": "🪙",
       "group": "gold",
-      "value": 71000000,
-      "change": -1000000
+      "value": 71500000,
+      "change": -500000
     },
     {
       "id": "gerami",
@@ -66,16 +66,16 @@
       "title": "طلای ۱۸ عیار (گرم)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 24765690,
-      "change": 260870
+      "value": 24959600,
+      "change": 454780
     },
     {
       "id": "abshodeh",
       "title": "مثقال طلا (آبشده)",
       "emoji": "🥇",
       "group": "gold",
-      "value": 107280000,
-      "change": 1130000
+      "value": 108120000,
+      "change": 1970000
     }
   ]
 }
