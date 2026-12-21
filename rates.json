@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-21T11:30:19+00:00",
-  "updated_fa": "15:00",
+  "updated_iso": "2026-12-21T11:36:14+00:00",
+  "updated_fa": "15:06",
   "updated_date": "1405-09-30",
   "currency": "toman",
   "source": "navasan.tech",
@@ -10,16 +10,16 @@
       "title": "یورو",
       "emoji": "🇪🇺",
       "group": "currency",
-      "value": 310610,
-      "change": -820
+      "value": 310500,
+      "change": -930
     },
     {
       "id": "usd",
       "title": "دلار آمریکا",
       "emoji": "🇺🇸",
       "group": "currency",
-      "value": 290200,
-      "change": -600
+      "value": 290100,
+      "change": -700
     },
     {
       "id": "sekkeh",
